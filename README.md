@@ -36,23 +36,7 @@ No accounts, no ads, no subscriptions, no tracking. Everything runs on the phone
 
 ## How the limit works
 
-```mermaid
-flowchart TD
-    A([Open a limited app]) --> B{Time left today?}
-    B -- yes --> C[Continue the budget<br/>thin progress bar on top]
-    B -- no session yet --> D{Limit already ran out today?}
-    D -- no --> E[Start a 5-minute budget]
-    D -- yes --> F[Unlock challenge<br/>overruns × step cards]
-    F -- all answered --> E
-    F -- give up --> X([App closes])
-    C --> G{Budget used up?}
-    E --> G
-    G -- no, you leave --> P[Pause: the budget is saved]
-    P --> A
-    G -- yes --> H[Time's up screen<br/>overrun +1]
-    H -- I need more time --> F
-    H -- close --> X
-```
+![Time limit flow](docs/time-limit-flow.svg)
 
 The budget is kept per app per day and survives leaving the app, locking the screen and restarting the phone,
 so "close and reopen" no longer gives you a fresh five minutes.
@@ -80,15 +64,7 @@ sequenceDiagram
 
 ## How voice commands find an engine
 
-```mermaid
-flowchart LR
-    M([Long-press mic]) --> R1[Last engine that worked]
-    R1 -- fails --> R2[On-device recognizer]
-    R2 -- fails --> R3[Installed recognition services<br/>Google first]
-    R3 -- fails --> R4[System default]
-    R4 -- fails --> R5[Google voice popup]
-    R1 & R2 & R3 & R4 & R5 -- text --> P[Parse command] --> Run([Open app · call · alarm · timer · torch · radio])
-```
+![Voice engine fallback](docs/voice-engines.svg)
 
 Some phones (ColorOS, for example) ship a default recognizer that refuses other apps,
 so the launcher tries every engine in turn and remembers the one that works.
