@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# signing: never commit
+*.jks
+*.keystore
+keystore.properties
+
+# built APKs (published as GitHub releases instead)
+*.apk
+progress-bar-example.png
