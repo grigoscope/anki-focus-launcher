@@ -10,6 +10,16 @@ No accounts, no ads, no subscriptions, no tracking. Everything runs on the phone
 
 **[⬇ Download the latest APK](../../releases/latest)** · Android 9+
 
+## Demo
+
+<p align="center">
+  <img src="docs/demo.gif" width="300" alt="Demo: Chrome's 5-minute limit runs out, reopening it asks AnkiDroid cards in both directions (a wrong answer adds a card), Chrome opens, then voice commands">
+</p>
+
+Chrome's 5 minutes run out → reopening it asks cards from a real AnkiDroid deck, English → Russian and Russian → English.
+A wrong answer adds one more card; each answer is saved to AnkiDroid. Then Chrome opens with a fresh budget, and a long press on the mic starts voice commands.
+Recorded on the Android emulator with AnkiDroid 2.25 and a 24-word demo deck.
+
 ---
 
 ## What it does
@@ -27,7 +37,7 @@ No accounts, no ads, no subscriptions, no tracking. Everything runs on the phone
 
 <p>
   <img src="docs/screenshots/home.png" width="200" alt="Home screen">
-  <img src="docs/challenge.svg" width="200" alt="Unlock challenge (illustration)">
+  <img src="docs/screenshots/challenge.png" width="200" alt="Unlock challenge with an AnkiDroid card">
   <img src="docs/screenshots/free-time.png" width="200" alt="Free-time suggestion">
   <img src="docs/screenshots/settings.png" width="200" alt="Settings">
 </p>
